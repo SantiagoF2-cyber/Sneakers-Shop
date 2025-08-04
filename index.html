@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Tienda de Zapatillas - Los mejores modelos de Nike, Adidas, Puma, Veja y Hoka."
+    />
+    <title>Tienda de Zapatillas</title>
+    <link rel="icon" href="imagenes/favicon.png" type="image/png" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="header">
+      <div class="logo">Sneakers Shop</div>
+      <nav class="nav" id="nav">
+        <a href="#productos">Productos</a>
+        <a href="#opiniones">Opiniones</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <div class="hamburger" id="hamburger">&#9776;</div>
+    </header>
+
+    <section class="hero-banner">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <h1>
+          <span class="destacado">Estilo</span> <span class="and">&</span>
+          <span class="destacado">Rendimiento</span>
+        </h1>
+        <h2>Las mejores zapatillas 2025</h2>
+        <p>Descubrí modelos exclusivos de Fluxe, Gadna, Sfc y Vankil.</p>
+        <a href="#productos" class="btn">Ver Colección</a>
+      </div>
+
+      <img
+        src="imagenes/portada.png"
+        alt="Zapatillas deportivas"
+        class="hero-bg"
+      />
+    </section>
+
+    <section class="productos" id="productos">
+      <h2 class="maquina">Nuestros Productos</h2>
+
+      <div class="marca">
+        <div class="marca-header">
+          <img src="imagenes/fluxe.png" alt="Logo Fluxe" />
+        </div>
+        <div class="galeria">
+          <div class="producto">
+            <img src="imagenes/fluxe1.png" alt="Zapatillas Fluxe Modelo 1" />
+            <h4>Fluxe Classic</h4>
+          </div>
+          <div class="producto">
+            <img src="imagenes/fluxe2.png" alt="Zapatillas Fluxe Modelo 2" />
+            <h4>Fluxe Urban</h4>
+          </div>
+          <div class="producto">
+            <img src="imagenes/fluxe3.png" alt="Zapatillas Fluxe Modelo 3" />
+            <h4>Fluxe Sport</h4>
+          </div>
+        </div>
+      </div>
+
+      <div class="marca">
+        <div class="marca-header">
+          <img src="imagenes/gadna.png" alt="Logo Gadna" />
+        </div>
+        <div class="galeria">
+          <div class="producto">
+            <img src="imagenes/gadna1.png" alt="Zapatillas Gadna Modelo 1" />
+            <h4>Gadna Fly</h4>
+          </div>
+          <div class="producto">
+            <img src="imagenes/gadna2.png" alt="Zapatillas Gadna Modelo 2" />
+            <h4>Gadna Runner</h4>
+          </div>
+          <div class="producto">
+            <img src="imagenes/gadna3.png" alt="Zapatillas Gadna Modelo 3" />
+            <h4>Gadna Speed</h4>
+          </div>
+        </div>
+      </div>
+
+      <div class="marca">
+        <div class="marca-header">
+          <img src="imagenes/sfc.png" alt="Logo SFC" />
+        </div>
+        <div class="galeria">
+          <div class="producto">
+            <img src="imagenes/sfc1.png" alt="Zapatillas SFC Modelo 1" />
+            <h4>SFC Max Air</h4>
+          </div>
+          <div class="producto">
+            <img src="imagenes/sfc2.png" alt="Zapatillas SFC Modelo 2" />
+            <h4>SFC Air</h4>
+          </div>
+          <div class="producto">
+            <img src="imagenes/sfc3.png" alt="Zapatillas SFC Modelo 3" />
+            <h4>SFC Revolution</h4>
+          </div>
+        </div>
+      </div>
+
+      <div class="marca">
+        <div class="marca-header">
+          <img src="imagenes/vankil.png" alt="Logo Vankil" />
+        </div>
+        <div class="galeria">
+          <div class="producto">
+            <img src="imagenes/vankil1.png" alt="Zapatillas Vankil Modelo 1" />
+            <h4>Vankil Runner2</h4>
+          </div>
+          <div class="producto">
+            <img src="imagenes/vankil2.png" alt="Zapatillas Vankil Modelo 2" />
+            <h4>Vankil Classic1</h4>
+          </div>
+          <div class="producto">
+            <img src="imagenes/vankil3.png" alt="Zapatillas Vankil Modelo 3" />
+            <h4>Vankil Street3</h4>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="opiniones" id="opiniones">
+      <h2 class="maquina">Lo que dicen nuestros clientes</h2>
+      <div class="slider" id="slider">
+        <div class="slide">
+          "Excelente calidad y envío rápido. ¡Recomiendo 100%!" - Juan
+        </div>
+        <div class="slide">
+          "Las mejores zapatillas que he comprado, súper cómodas." - María
+        </div>
+        <div class="slide">
+          "Atención al cliente impecable, muy satisfecho." - Pedro
+        </div>
+        <div class="slide">
+          "100% recomendables, me quedaron excelentes." - Julian
+        </div>
+        <div class="slide">
+          "Las Vankil no se consiguen en todos lados, de 10!." - Jesica
+        </div>
+      </div>
+    </section>
+
+    <section class="contacto" id="contacto">
+      <h2>Contacto</h2>
+      <form action="https://formsubmit.co/tu-correo@ejemplo.com" method="POST">
+        <input type="text" name="name" placeholder="Tu Nombre" required />
+
+        <input type="email" name="email" placeholder="Tu Email" required />
+
+        <textarea
+          name="message"
+          rows="5"
+          placeholder="Tu Mensaje"
+          required
+        ></textarea>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+
+    <footer class="footer" id="pie">
+      <div class="footer-contenido">
+        <p>&copy; 2025 Sneakers Shop - Todos los derechos reservados</p>
+        <div class="redes">
+          <a href="https://wa.me/" target="_blank">
+            <img src="imagenes/whatsapp.png" alt="WhatsApp" />
+          </a>
+          <a href="https://linkedin.com/" target="_blank">
+            <img src="imagenes/linkedin.png" alt="LinkedIn" />
+          </a>
+          <a href="mailto:info@sneakershop.com">
+            <img src="imagenes/correo.png" alt="Correo" />
+          </a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
